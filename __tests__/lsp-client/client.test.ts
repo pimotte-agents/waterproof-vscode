@@ -600,6 +600,7 @@ describe("LspClient.processDiagnostics message segments", () => {
   });
 });
 
+// AI-generated, might encode existing buggy behaviour.
 describe("LspClient.startWithHandlers completions on document change", () => {
   /** A test client for a given LSP language ("rocq", "lean4", ...). */
   class LanguageTestClient extends TestLspClient {
